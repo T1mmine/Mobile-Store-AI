@@ -1,1 +1,1 @@
-# Mobil-Ma-aza-AI
+# store_app_ai
